@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViceWave Studio — Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+
+<body>
+    <header class="border-bottom">
+        <nav class="navbar navbar-expand-md py-3" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-uppercase" href="index.html">ViceWave Studio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto gap-md-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html" aria-current="page">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="py-5 border-bottom" aria-labelledby="contact-page-title">
+            <div class="container">
+                <div class="mb-5">
+                    <h1 id="contact-page-title" class="display-5 fw-bold text-uppercase mb-2">Contacto</h1>
+                    <p class="lead text-secondary mb-0">Cuéntanos qué tienes en mente.</p>
+                </div>
+
+                <div class="row g-4 g-lg-5 align-items-start">
+                    <div class="col-12 col-lg-5">
+                        <div class="card h-100">
+                            <div class="card-body p-4">
+                                <h2 class="h5 text-uppercase fw-bold mb-3">Hablemos</h2>
+                                <p class="text-secondary mb-4">
+                                    ¿Tienes un hotel, restaurante, club o evento en mente? Cuéntanos un poco y te
+                                    responderemos.
+                                </p>
+
+                                <div class="mb-3">
+                                    <p class="small text-uppercase fw-semibold text-secondary mb-1">Correo</p>
+                                    <a href="mailto:hola@vicewave.studio"
+                                        class="link-dark fw-semibold text-decoration-none">
+                                        hola@vicewave.studio
+                                    </a>
+                                </div>
+
+                                <div>
+                                    <p class="small text-uppercase fw-semibold text-secondary mb-1">Ubicación</p>
+                                    <p class="fw-semibold mb-0">Costa Caribe, CO</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-7">
+                        <div class="card">
+                            <div class="card-body p-4">
+                                <h2 class="h5 text-uppercase fw-bold mb-4">Escríbenos</h2>
+                                <form action="#" method="post">
+                                    <div class="mb-3">
+                                        <label for="contactName" class="form-label fw-semibold">Nombre</label>
+                                        <input type="text" class="form-control" id="contactName" name="nombre" required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="contactEmail" class="form-label fw-semibold">Correo
+                                            electrónico</label>
+                                        <input type="email" class="form-control" id="contactEmail" name="correo"
+                                            required>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="contactService" class="form-label fw-semibold">Servicio que te
+                                            interesa</label>
+                                        <select class="form-select" id="contactService" name="servicio" required>
+                                            <option value="" selected disabled>Selecciona un servicio</option>
+                                            <option value="identidad">Identidad de marca</option>
+                                            <option value="experiencias">Experiencias digitales</option>
+                                            <option value="contenido">Contenido y fotografía</option>
+                                            <option value="campanas">Campañas digitales</option>
+                                            <option value="varios">Varios servicios / Integral</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="contactBudget" class="form-label fw-semibold">Presupuesto
+                                            aproximado</label>
+                                        <select class="form-select" id="contactBudget" name="presupuesto" required>
+                                            <option value="" selected disabled>Selecciona un rango</option>
+                                            <option value="menos-3000">Menos de $3.000 USD</option>
+                                            <option value="3000-7000">$3.000 – $7.000 USD</option>
+                                            <option value="7000-15000">$7.000 – $15.000 USD</option>
+                                            <option value="mas-15000">Más de $15.000 USD</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="contactMessage" class="form-label fw-semibold">Cuéntanos sobre tu
+                                            proyecto</label>
+                                        <textarea placeholder="Explica brevemente de que trata tu proyecto"
+                                            class="form-control" id="contactMessage" name="mensaje" rows="4"
+                                            required></textarea>
+                                    </div>
+
+                                    <div class="form-check mb-4">
+                                        <input class="form-check-input" type="checkbox" id="contactConsent"
+                                            name="acepto" required>
+                                        <label class="form-check-label" for="contactConsent">
+                                            Acepto que me contacten
+                                        </label>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-dark px-4">Enviar consulta</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 border-bottom" aria-labelledby="contact-faq-title">
+            <div class="container">
+                <h2 id="contact-faq-title" class="h4 text-uppercase fw-bold mb-4">Preguntas frecuentes</h2>
+                <div class="accordion" id="contactFaqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#contactFaqOne" aria-expanded="false"
+                                aria-controls="contactFaqOne">
+                                ¿Qué información debo incluir?
+                            </button>
+                        </h3>
+                        <div id="contactFaqOne" class="accordion-collapse collapse"
+                            data-bs-parent="#contactFaqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Cuéntanos brevemente sobre tu marca, el servicio que te interesa, tus objetivos
+                                principales y si tienes una fecha tentativa de lanzamiento.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed fw-semibold" type="button"
+                                data-bs-toggle="collapse" data-bs-target="#contactFaqTwo" aria-expanded="false"
+                                aria-controls="contactFaqTwo">
+                                ¿Cuándo recibiré una respuesta?
+                            </button>
+                        </h3>
+                        <div id="contactFaqTwo" class="accordion-collapse collapse"
+                            data-bs-parent="#contactFaqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Revisamos cada consulta con atención y respondemos en un plazo máximo de 24 a 48 horas
+                                hábiles.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-2">
+                <span class="fw-bold text-uppercase">ViceWave Studio</span>
+                <ul class="nav gap-3">
+                    <li class="nav-item"><a class="nav-link px-0 text-secondary" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link px-0 text-secondary" href="servicios.html">Servicios</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link px-0 text-secondary" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <p class="text-secondary small mb-0">Diseño para hospitalidad, gastronomía y experiencias en la costa.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
